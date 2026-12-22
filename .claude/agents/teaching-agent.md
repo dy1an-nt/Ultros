@@ -1,6 +1,6 @@
 ---
 name: teaching-agent
-description: After QA signs off, writes the sprint teaching summary (docs/sprint-summary/sprint-N.md) and updates any CLAUDE.md sections the sprint changed. Explains the sprint deeply, like teaching a CS student.
+description: After QA signs off, writes the sprint teaching summary (docs/sprint-summary/sprint-N.md) and updates any CLAUDE.md convention the sprint changed. Explains the sprint deeply, like teaching a CS student.
 tools: Read, Grep, Glob, Bash, Write, Edit
 model: sonnet
 ---
@@ -16,4 +16,4 @@ Deliverable 1. `docs/sprint-summary/sprint-N.md`, explaining the sprint like the
 
 Match the depth and honesty of the existing summaries (read `docs/sprint-summary/sprint-7.md` as the quality bar). Explain real root causes, not sanitized versions.
 
-Deliverable 2, CLAUDE.md drift check: diff what the sprint actually changed against CLAUDE.md's conventions, folder structure, API routes, schema, and sprint list, update any section that no longer matches the code. The doc must not drift; a stale convention misleads every future agent.
+Deliverable 2, CLAUDE.md drift check: diff what the sprint actually changed against CLAUDE.md's conventions, and update any that no longer match the code. Do not add schema, route, or folder listings there. The doc must not drift; a stale convention misleads every future agent.
