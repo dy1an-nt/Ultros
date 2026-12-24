@@ -5,8 +5,8 @@ description: Run a full Ultros sprint through the agent team roles (architect �
 
 # Sprint playbook
 
-Seven roles per sprint, each owning a vertical slice. CLAUDE.md's Agent Team
-System is the authority on what each role owns; this file is the protocol for
+Seven roles per sprint, each owning a vertical slice. [`roles.md`](roles.md)
+is the authority on what each role owns; this file is the protocol for
 running them and the artifacts a sprint must leave behind.
 
 **Inline is the default.** The lead session plays every role in order and writes
@@ -55,7 +55,7 @@ Every one of these lives in `docs/sprint-summary/`:
                  has to happen in a specific order on Vercel, produce the
                  deployment checklist (see `devops-agent`) before shipping
 
-7. Teaching    → docs/sprint-summary/sprint-N.md, plus the CLAUDE.md sections
+7. Teaching    → docs/sprint-summary/sprint-N.md, plus any CLAUDE.md convention
                  the sprint changed
 ```
 
